@@ -207,25 +207,25 @@ This implementation plan creates two separate learning projects (backend and fro
     - Create `src/lib/utils.ts` for cn() helper
     - _Requirements: 11.4_
 
-  - [ ] 5.4 Update frontend package.json
+  - [x] 5.4 Update frontend package.json
     - Add dependencies: `react-router-dom`, `axios`, `zod`, `react-hook-form`, `@hookform/resolvers`
     - Add dev dependencies: `eslint`, `eslint-plugin-react`, `eslint-plugin-react-hooks`, `@typescript-eslint/parser`, `@typescript-eslint/eslint-plugin`, `prettier`, `eslint-config-prettier`, `vitest`, `@vitest/ui`, `@testing-library/react`, `@testing-library/jest-dom`, `jsdom`, `fast-check`
     - Add scripts: `dev`, `build`, `preview`, `test`, `test:unit`, `test:property`, `test:integration`, `lint`, `format`, `validate-challenges`
     - _Requirements: 11.5, 11.7, 21.2, 21.3, 21.5_
 
-  - [~] 5.5 Create frontend TypeScript configuration
+  - [x] 5.5 Create frontend TypeScript configuration
     - Update `tsconfig.json` with strict mode, paths for @ alias
     - Configure for React JSX
     - Enable `esModuleInterop`, `resolveJsonModule`, `skipLibCheck`
     - _Requirements: 11.6_
 
-  - [~] 5.6 Create frontend ESLint and Prettier configuration
+  - [x] 5.6 Create frontend ESLint and Prettier configuration
     - Create `.eslintrc.json` with React and TypeScript rules
     - Create `.prettierrc` with formatting rules
     - Add `.prettierignore`
     - _Requirements: 21.2, 21.3_
 
-  - [~] 5.7 Create frontend environment configuration files
+  - [ ] 5.7 Create frontend environment configuration files
     - Create `.env.example` with: `VITE_API_BASE_URL`, `VITE_API_TIMEOUT`
     - Update `.gitignore` to exclude `.env`, `dist/`, `coverage/`
     - _Requirements: 21.1_
